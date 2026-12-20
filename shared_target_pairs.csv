@@ -1,0 +1,932 @@
+compound_a,relationship_a,compound_b,relationship_b,shared_target,target_type,direction_flag
+Berberine,inhibits,Piperine,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Quercetin,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Berberine,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Berberine,induces,Piperine,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Quercetin,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Resveratrol,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Resveratrol,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Silybin,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Hyperforin,induces,CYP3A4,enzyme,concordant
+Berberine,induces,Hyperforin,induces,CYP3A4,enzyme,concordant
+Berberine,induces,Hyperforin,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Retinol (Vitamin A),induces,CYP3A4,enzyme,concordant
+Berberine,induces,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Astaxanthin,induces,CYP3A4,enzyme,concordant
+Berberine,induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Berberine,induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Berberine,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Berberine,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Berberine,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Berberine,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Berberine,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Berberine,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Berberine,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Piperine,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Quercetin,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Curcumin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Curcumin,induces,Berberine,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Berberine,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Piperine,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Quercetin,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Resveratrol,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Resveratrol,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Silybin,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Hyperforin,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Hyperforin,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Hyperforin,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Retinol (Vitamin A),induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Astaxanthin,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Curcumin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Curcumin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Retinol (Vitamin A),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Astaxanthin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Retinol (Vitamin A),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Astaxanthin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Hyperforin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Hyperforin,induces,Allicin,induces,ABCB1,transporter,concordant
+Hyperforin,induces,Retinol (Vitamin A),inhibits,ABCB1,transporter,directionally_mixed
+Hyperforin,induces,Calcitriol (active Vitamin D),induces,ABCB1,transporter,concordant
+Hyperforin,induces,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,concordant
+Hyperforin,induces,Glycyrrhizin,induces,ABCB1,transporter,concordant
+Hyperforin,induces,Menaquinone (Vitamin K2),induces,ABCB1,transporter,concordant
+Hyperforin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Hyperforin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Hyperforin,induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Hyperforin,induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Hyperforin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Hyperforin,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Hyperforin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Hyperforin,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Quercetin,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Piperine,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Piperine,inhibits,Quercetin,inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Quercetin,inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Epigallocatechin gallate (EGCG),inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Hyperforin,induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Allicin,induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Retinol (Vitamin A),inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Calcitriol (active Vitamin D),induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Glycyrrhizin,induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Menaquinone (Vitamin K2),induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Piperine,inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Piperine,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Resveratrol,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Quercetin,inhibits,Epigallocatechin gallate (EGCG),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Hyperforin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Allicin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Retinol (Vitamin A),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Calcitriol (active Vitamin D),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Glycyrrhizin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Menaquinone (Vitamin K2),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Resveratrol,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Melatonin,substrate_of,CYP1A2,enzyme,directionally_mixed
+Resveratrol,inhibits,Yohimbine,inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Melatonin,substrate_of,CYP1A2,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Yohimbine,inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Silybin,inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Silybin,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Melatonin,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Choline,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Yohimbine,substrate_of,CYP2D6,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Silybin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Silybin,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Silybin,inhibits,Melatonin,substrate_of,CYP2C19,enzyme,directionally_mixed
+Silybin,inhibits,L-Arginine,inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Riboflavin (Vitamin B2),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Silybin,inhibits,Melatonin,inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Choline,inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Yohimbine,substrate_of,CYP2D6,enzyme,directionally_mixed
+Silybin,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Silybin,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Allicin,induces,Retinol (Vitamin A),inhibits,ABCB1,transporter,directionally_mixed
+Allicin,induces,Calcitriol (active Vitamin D),induces,ABCB1,transporter,concordant
+Allicin,induces,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,concordant
+Allicin,induces,Glycyrrhizin,induces,ABCB1,transporter,concordant
+Allicin,induces,Menaquinone (Vitamin K2),induces,ABCB1,transporter,concordant
+Allicin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Allicin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Allicin,induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Allicin,induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Allicin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Melatonin,substrate_of,Yohimbine,inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,directionally_mixed
+Melatonin,substrate_of,L-Arginine,inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Docosahexaenoic acid (DHA),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Riboflavin (Vitamin B2),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Astaxanthin,inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Yohimbine,inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Gingerol,inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,directionally_mixed
+Melatonin,substrate_of,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,concordant
+Cholecalciferol (Vitamin D3),substrate_of,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cholecalciferol (Vitamin D3),substrate_of,Calcitriol (active Vitamin D),induces,CYP24A1,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Choline,inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Lutein,inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Astaxanthin,induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Retinol (Vitamin A),induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Retinol (Vitamin A),inhibits,Calcitriol (active Vitamin D),induces,ABCB1,transporter,directionally_mixed
+Retinol (Vitamin A),inhibits,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,directionally_mixed
+Retinol (Vitamin A),inhibits,Glycyrrhizin,induces,ABCB1,transporter,directionally_mixed
+Retinol (Vitamin A),inhibits,Menaquinone (Vitamin K2),induces,ABCB1,transporter,directionally_mixed
+Retinol (Vitamin A),inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Retinol (Vitamin A),inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Retinol (Vitamin A),inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Retinol (Vitamin A),inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Retinol (Vitamin A),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Choline,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Yohimbine,substrate_of,CYP2D6,enzyme,directionally_mixed
+Choline,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Choline,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Choline,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Choline,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Copper (ion/element),inhibits,Pregnenolone,inhibits,GABA_A,receptor,concordant
+Copper (ion/element),inhibits,Pregnenolone,inhibits,GABA_A,receptor,concordant
+Copper (ion/element),inhibits,Pregnenolone,inhibits,GABA_A,receptor,concordant
+Copper (ion/element),inhibits,Pregnenolone,inhibits,GABA_A,receptor,concordant
+Docosahexaenoic acid (DHA),inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Riboflavin (Vitamin B2),inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Docosahexaenoic acid (DHA),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Eicosapentaenoic acid (EPA),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Lutein,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Lutein,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Lutein,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Astaxanthin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Astaxanthin,inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Astaxanthin,inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Astaxanthin,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Astaxanthin,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Astaxanthin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Astaxanthin,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Calcitriol (active Vitamin D),induces,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,concordant
+Calcitriol (active Vitamin D),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Calcitriol (active Vitamin D),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Calcitriol (active Vitamin D),induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Calcitriol (active Vitamin D),induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Calcitriol (active Vitamin D),induces,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,concordant
+Calcitriol (active Vitamin D),induces,Glycyrrhizin,induces,ABCB1,transporter,concordant
+Calcitriol (active Vitamin D),induces,Menaquinone (Vitamin K2),induces,ABCB1,transporter,concordant
+Calcitriol (active Vitamin D),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Calcitriol (active Vitamin D),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Calcitriol (active Vitamin D),induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Calcitriol (active Vitamin D),induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Calcitriol (active Vitamin D),induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Yohimbine,substrate_of,Gingerol,inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,substrate_of,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,directionally_mixed
+Yohimbine,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Yohimbine,inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Yohimbine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Yohimbine,inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Yohimbine,inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Yohimbine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Yohimbine,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Phylloquinone (Vitamin K1),induces,Glycyrrhizin,induces,ABCB1,transporter,concordant
+Phylloquinone (Vitamin K1),induces,Menaquinone (Vitamin K2),induces,ABCB1,transporter,concordant
+Phylloquinone (Vitamin K1),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Phylloquinone (Vitamin K1),induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Phylloquinone (Vitamin K1),induces,Glycyrrhizin,induces,CYP3A4,enzyme,concordant
+Phylloquinone (Vitamin K1),induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Phylloquinone (Vitamin K1),induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Phylloquinone (Vitamin K1),induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Gingerol,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Gingerol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Gingerol,inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Gingerol,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Gingerol,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Gingerol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Gingerol,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Gingerol,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Gingerol,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Glycyrrhizin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Glycyrrhizin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,concordant
+Glycyrrhizin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Glycyrrhizin,induces,Menaquinone (Vitamin K2),induces,ABCB1,transporter,concordant
+Glycyrrhizin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Glycyrrhizin,induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Glycyrrhizin,induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Glycyrrhizin,induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Glycyrrhizin,induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Cannabidiol (CBD),substrate_of,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),substrate_of,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Cannabidiol (CBD),inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Menaquinone (Vitamin K2),induces,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,directionally_mixed
+Menaquinone (Vitamin K2),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Menaquinone (Vitamin K2),induces,Proanthocyanidin,inhibits,ABCB1,transporter,directionally_mixed
+Menaquinone (Vitamin K2),induces,Spirulina (whole-food extract),inhibits,ABCB1,transporter,directionally_mixed
+Menaquinone (Vitamin K2),induces,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,concordant
+Menaquinone (Vitamin K2),induces,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,directionally_mixed
+Proanthocyanidin,inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Proanthocyanidin,inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Proanthocyanidin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Proanthocyanidin,inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Proanthocyanidin,inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Proanthocyanidin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Kava extract (kavalactone mixture),inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Kava extract (kavalactone mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Black cohosh extract (mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Black cohosh extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Black cohosh extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Chamomile extract (mixture),inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Chamomile extract (mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Chamomile extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Chamomile extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Fenugreek extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Fenugreek extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Goldenseal extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Goldenseal extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Goldenseal extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Goldenseal extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Grape seed extract (proanthocyanidin mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Licorice root extract (mixture),inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Licorice root extract (mixture),inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Licorice root extract (mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Licorice root extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Licorice root extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Licorice root extract (mixture),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Licorice root extract (mixture),inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Licorice root extract (mixture),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Licorice root extract (mixture),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Licorice root extract (mixture),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Spirulina (whole-food extract),inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Spirulina (whole-food extract),inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Spirulina (whole-food extract),inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Spirulina (whole-food extract),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Curcumin,inhibits,Quercetin,inhibits,ABCG2,transporter,concordant
+Curcumin,inhibits,Quercetin,inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Resveratrol,inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Silybin,inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Curcumin,inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Berberine,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Silybin,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Melatonin,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Choline,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Yohimbine,substrate_of,CYP2D6,enzyme,directionally_mixed
+Berberine,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Berberine,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Quercetin,inhibits,Epigallocatechin gallate (EGCG),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Hyperforin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Allicin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Retinol (Vitamin A),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Calcitriol (active Vitamin D),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Glycyrrhizin,induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Menaquinone (Vitamin K2),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Quercetin,inhibits,Resveratrol,inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Silybin,inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Quercetin,inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Melatonin,substrate_of,CYP1A2,enzyme,directionally_mixed
+Resveratrol,inhibits,Yohimbine,inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Resveratrol,inhibits,Silybin,inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Melatonin,substrate_of,CYP2C19,enzyme,directionally_mixed
+Resveratrol,inhibits,L-Arginine,inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Riboflavin (Vitamin B2),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Resveratrol,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Silybin,inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Gingerol,inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP2C9,enzyme,concordant
+Resveratrol,inhibits,Epigallocatechin gallate (EGCG),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Silybin,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Hyperforin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Hyperforin,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Cholecalciferol (Vitamin D3),substrate_of,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Retinol (Vitamin A),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Choline,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Lutein,inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Astaxanthin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Calcitriol (active Vitamin D),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Phylloquinone (Vitamin K1),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Glycyrrhizin,induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Cannabidiol (CBD),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Cannabidiol (CBD),substrate_of,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Resveratrol,inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Resveratrol,inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Epigallocatechin gallate (EGCG),inhibits,Hyperforin,induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Allicin,induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Retinol (Vitamin A),inhibits,ABCB1,transporter,concordant
+Epigallocatechin gallate (EGCG),inhibits,Calcitriol (active Vitamin D),induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Phylloquinone (Vitamin K1),induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Glycyrrhizin,induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Menaquinone (Vitamin K2),induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Epigallocatechin gallate (EGCG),inhibits,Proanthocyanidin,inhibits,ABCB1,transporter,concordant
+Epigallocatechin gallate (EGCG),inhibits,Spirulina (whole-food extract),inhibits,ABCB1,transporter,concordant
+Epigallocatechin gallate (EGCG),inhibits,Grape seed extract (proanthocyanidin mixture),induces,ABCB1,transporter,directionally_mixed
+Epigallocatechin gallate (EGCG),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,ABCB1,transporter,concordant
+Melatonin,inhibits,Choline,inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Yohimbine,inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Yohimbine,substrate_of,CYP2D6,enzyme,directionally_mixed
+Melatonin,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Melatonin,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+L-Arginine,inhibits,Docosahexaenoic acid (DHA),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Riboflavin (Vitamin B2),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+L-Arginine,inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Eicosapentaenoic acid (EPA),inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Astaxanthin,inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Yohimbine,inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Gingerol,inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Cannabidiol (CBD),inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Riboflavin (Vitamin B2),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Yohimbine,inhibits,Gingerol,inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Cannabidiol (CBD),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Yohimbine,inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Spirulina (whole-food extract),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP1A2,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2C19,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP2C19,enzyme,concordant
+Cannabidiol (CBD),inhibits,Licorice root extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Black cohosh extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Goldenseal extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Fenugreek extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP2D6,enzyme,concordant
+Cannabidiol (CBD),inhibits,Menaquinone (Vitamin K2),induces,CYP3A4,enzyme,directionally_mixed
+Cannabidiol (CBD),inhibits,Grape seed extract (proanthocyanidin mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Licorice root extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Chamomile extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Kava extract (kavalactone mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Goldenseal extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Fenugreek extract (mixture),inhibits,CYP3A4,enzyme,concordant
+Cannabidiol (CBD),inhibits,Feverfew extract (mixture),inhibits,CYP3A4,enzyme,concordant

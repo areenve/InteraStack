@@ -1,0 +1,98 @@
+compound_id,name,tier,pubchem_cid,molecular_formula,molecular_weight,canonical_smiles,iupac_name,data_source,verified_against_known_formula,fetched_at,notes
+1,Curcumin,1,969516.0,C21H20O6,368.38,COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O,"(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione",PubChem PUG View (live fetch),1,2026-08-12,
+2,Berberine,1,2353.0,C20H18NO4+,336.4,COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC,"16,17-dimethoxy-5,7-dioxa-13-azoniapentacyclo[11.8.0.0^2,10.0^4,8.0^15,20]henicosa-1(13),2,4(8),9,14,16,18,20-octaene",PubChem PUG View (live fetch),1,2026-08-12,
+3,Piperine,1,638024.0,C17H19NO3,285.34,C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3,"(2E,4E)-5-(1,3-benzodioxol-5-yl)-1-piperidin-1-ylpenta-2,4-dien-1-one",PubChem PUG View (live fetch),1,2026-08-12,
+4,Quercetin,1,5280343.0,C15H10O7,302.24,C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,"2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",PubChem PUG View (live fetch),1,2026-08-12,
+5,Resveratrol,1,445154.0,C14H12O3,228.24,C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O,"5-[(E)-2-(4-hydroxyphenyl)ethenyl]benzene-1,3-diol",PubChem PUG View (live fetch),1,2026-08-12,
+6,Epigallocatechin gallate (EGCG),1,65064.0,C22H18O11,458.4,C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O,"[(2R,3R)-5,7-dihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2H-chromen-3-yl] 3,4,5-trihydroxybenzoate",PubChem PUG View (live fetch),1,2026-08-12,
+7,Silybin,1,1549163.0,C25H22O10,482.4,COC1=C(C=CC(=C1)[C@H]2[C@@H](OC3=C(O2)C=C(C=C3)[C@H]4[C@@H](C(=O)C5=C(C=C(C=C5O4)O)O)O)CO)O,"(2S,3S)-3,5,7-trihydroxy-2-[(2S,3S)-3-(4-hydroxy-3-methoxyphenyl)-2-(hydroxymethyl)-2,3-dihydro-1,4-benzodioxin-6-yl]-2,3-dihydrochromen-4-one",PubChem PUG View (live fetch),1,2026-08-12,
+8,Hyperforin,1,441298.0,C35H52O4,536.8,CC(C)C(=O)[C@]12C(=O)C(=C([C@](C1=O)(C[C@@H]([C@@]2(C)CCC=C(C)C)CC=C(C)C)CC=C(C)C)O)CC=C(C)C,"(1R,5R,7S,8R)-4-hydroxy-8-methyl-3,5,7-tris(3-methylbut-2-enyl)-8-(4-methylpent-3-enyl)-1-(2-methylpropanoyl)bicyclo[3.3.1]non-3-ene-2,9-dione",PubChem PUG View (live fetch),1,2026-08-12,
+9,Ginsenoside Rb1,1,9898279.0,C54H92O23,1109.3,CC(=CCC[C@@](C)([C@H]1CC[C@@]2([C@@H]1[C@@H](C[C@H]3[C@]2(CC[C@@H]4[C@@]3(CC[C@@H](C4(C)C)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O)C)C)O)C)O[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO[C@H]8[C@@H]([C@H]([C@@H]([C@H](O8)CO)O)O)O)O)O)O)C,ginsenoside Rb1 (dammarane-type triterpene saponin),PubChem PUG View (live fetch),1,2026-08-12,
+10,Ginkgolide B,1,11973122.0,C20H24O10,424.4,C[C@@H]1C(=O)O[C@@H]2[C@]1([C@@]34C(=O)O[C@H]5[C@]3([C@@H]2O)[C@@]6([C@@H](C5)C(C)(C)C)[C@H](C(=O)O[C@H]6O4)O)O,"(1R,3R,6R,7S,8S,10R,11R,12S,13S,16S,17R)-8-tert-butyl-6,12,17-trihydroxy-16-methyl-2,4,14,19-tetraoxahexacyclo[8.7.2.0^1,11.0^3,7.0^7,11.0^13,17]nonadecane-5,15,18-trione",PubChem PUG View (live fetch),1,2026-08-12,
+11,Withaferin A,1,265237.0,C28H38O6,470.6,CC1=C(C(=O)O[C@H](C1)[C@@H](C)[C@H]2CC[C@@H]3[C@@]2(CC[C@H]4[C@H]3C[C@@H]5[C@]6([C@@]4(C(=O)C=C[C@@H]6O)C)O5)C)CO,withaferin A (withanolide steroidal lactone),PubChem PUG View (live fetch),1,2026-08-12,
+12,Valerenic acid,1,6440940.0,C15H22O2,234.33,C[C@@H]1CC[C@H](C2=C(CC[C@H]12)C)/C=C(\C)/C(=O)O,"(E)-3-[(4S,7R,7aR)-3,7-dimethyl-2,4,5,6,7,7a-hexahydro-1H-inden-4-yl]-2-methylprop-2-enoic acid",PubChem PUG View (live fetch),1,2026-08-12,
+13,Allicin,1,65036.0,C6H10OS2,162.3,C=CCSS(=O)CC=C,3-prop-2-enylsulfinylsulfanylprop-1-ene,PubChem PUG View (live fetch),1,2026-08-12,
+14,Melatonin,1,896.0,C13H16N2O2,232.28,CC(=O)NCCC1=CNC2=C1C=C(C=C2)OC,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide,PubChem PUG View (live fetch),1,2026-08-12,
+15,Coenzyme Q10 (Ubiquinone),1,5281915.0,C59H90O4,863.3,CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CCC=C(C)C,"2-[(2E,6E,10E,14E,18E,22E,26E,30E,34E)-3,7,11,15,19,23,27,31,35,39-decamethyltetraconta-2,6,10,14,18,22,26,30,34,38-decaenyl]-5,6-dimethoxy-3-methylcyclohexa-2,5-diene-1,4-dione",PubChem PUG View (live fetch),1,2026-08-12,
+16,5-Hydroxytryptophan (5-HTP),1,144.0,C11H12N2O3,220.22,C1=CC2=C(C=C1O)C(=CN2)CC(C(=O)O)N,2-amino-3-(5-hydroxy-1H-indol-3-yl)propanoic acid,PubChem PUG View (live fetch),1,2026-08-12,
+17,Cholecalciferol (Vitamin D3),1,5280795.0,C27H44O,384.64,C[C@H](CCCC(C)C)[C@H]1CC[C@@H]\2[C@@]1(CCC/C2=C\C=C/3\C[C@H](CCC3=C)O)C,"(1S,3Z)-3-[(2E)-2-[(1R,3aS,7aR)-7a-methyl-1-[(2R)-6-methylheptan-2-yl]-octahydro-1H-inden-4-ylidene]ethylidene]-4-methylenecyclohexan-1-ol",PubChem PUG View (live fetch),1,2026-08-12,
+18,L-Ascorbic acid (Vitamin C),1,54670067.0,C6H8O6,176.12,C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O,"(2R)-2-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxy-2H-furan-5-one",PubChem PUG View (live fetch),1,2026-08-12,
+19,alpha-Tocopherol (Vitamin E),2,1742129.0,C29H50O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+20,Calcium (ion/element),2,5460341.0,Ca,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+21,Retinol (Vitamin A),2,445354.0,C20H30O,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+22,L-Arginine,2,6322.0,C6H14N4O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+23,Copper (ion/element),2,23978.0,Cu,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+24,Folic acid (Vitamin B9),2,135398658.0,C19H19N7O6,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+25,Choline,2,305.0,C5H14NO+,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+26,Docosahexaenoic acid (DHA),2,445580.0,C22H32O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,PubChem synonym: Doconexent
+27,Gamma-Aminobutyric acid (GABA),2,119.0,C4H9NO2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+28,L-Tryptophan,2,6305.0,C11H12N2O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+29,L-Lysine,2,5962.0,C6H14N2O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+30,Selenium (element),2,6326970.0,Se,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+31,Glycine,2,750.0,C2H5NO2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+32,L-Carnitine,2,10917.0,C7H15NO3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+33,L-Cysteine,2,5862.0,C3H7NO2S,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+34,L-Tyrosine,2,6057.0,C9H11NO3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+35,Taurine,2,1123.0,C2H7NO3S,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+36,Iron (ion/element),2,23925.0,Fe,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+37,Magnesium (ion/element),2,5462224.0,Mg,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+38,alpha-Linolenic acid (ALA),2,5280934.0,C18H30O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+39,Lycopene,2,446925.0,C40H56,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+40,Cyanocobalamin (Vitamin B12),2,166596686.0,C63H88CoN14O14P,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+41,beta-Carotene,2,5280489.0,C40H56,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+42,Thiamine (Vitamin B1),2,1130.0,C12H17N4OS+,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+43,Pyridoxine (Vitamin B6),2,1054.0,C8H11NO3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+44,Biotin (Vitamin B7),2,171548.0,C10H16N2O3S,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+45,DHEA (Dehydroepiandrosterone),2,5881.0,C19H28O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+46,Potassium (ion/element),2,5462222.0,K,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+47,N-Acetylcysteine (NAC),2,12035.0,C5H9NO3S,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+48,Riboflavin (Vitamin B2),2,493570.0,C17H20N4O6,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+49,Creatine,2,586.0,C4H9N3O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+50,Niacin (Vitamin B3),2,938.0,C6H5NO2,,,,PubChem name/CID page (live fetch),1,2026-08-12,PubChem name: Nicotinic acid
+51,L-Glutamine,2,5961.0,C5H10N2O3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+52,Eicosapentaenoic acid (EPA),2,5282847.0,C20H30O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+53,Lutein,2,5281243.0,C40H56O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+54,Astaxanthin,2,5281224.0,C40H52O4,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+55,Phosphatidylcholine (Lecithin),2,16213884.0,C42H80NO8P,,,,PubChem name/CID page (live fetch),1,2026-08-12,"CID corrected during build -- see note above; PubChem entry name is 'Lecithin', a representative species (phosphatidylcholine is a variable-chain lipid class)"
+56,Molybdenum (element),2,23932.0,Mo,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+57,Iodine (element),2,807.0,I2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+58,Boron (element),2,5462311.0,B,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+59,Glucosamine,2,439213.0,C6H13NO5,,,,PubChem name/CID page (live fetch),1,2026-08-12,PubChem name: D-Glucosamine
+60,alpha-Lipoic acid,2,864.0,C8H14O2S2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+61,Phosphatidylserine,2,9547096.0,C42H82NO10P,,,,PubChem name/CID page (live fetch),1,2026-08-12,Representative species; phosphatidylserine is a variable-chain lipid class
+62,Calcitriol (active Vitamin D),2,5280453.0,C27H44O3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+63,S-Adenosylmethionine (SAMe),2,34755.0,C15H22N6O5S,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+64,Yohimbine,2,8969.0,C21H26N2O3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+65,Phylloquinone (Vitamin K1),2,5284607.0,C31H46O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+66,Gingerol,2,442793.0,C17H26O4,,,,PubChem name/CID page (live fetch),1,2026-08-12,PubChem name: (6)-Gingerol
+67,Manganese (ion/element),2,23930.0,Mn,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+68,Phosphorus (element),2,5462309.0,P,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+69,Zeaxanthin,2,5280899.0,C40H56O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+70,Inulin,2,7620.0,,,,,PubChem name/CID page (live fetch),1,2026-08-12,Variable-length fructan polysaccharide; PubChem does not expose a single fixed molecular formula for it
+71,Pregnenolone,2,8955.0,C21H32O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+72,Pantothenic acid (Vitamin B5),2,6613.0,C9H17NO5,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+73,Glycyrrhizin,2,14982.0,C42H62O16,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+74,Cannabidiol (CBD),2,644019.0,C21H30O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+75,L-Theanine,2,439378.0,C7H14N2O3,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+76,beta-Glucan,2,439262.0,C18H32O16,,,,PubChem name/CID page (live fetch),1,2026-08-12,Representative oligomer; beta-glucan is a variable-length polysaccharide
+77,Menaquinone (Vitamin K2),2,14009404.0,C36H48O2,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+78,Nad+,2,170855691.0,C21H29N7O14P2+2,,,,PubChem name/CID page (live fetch),1,2026-08-12,PubChem name: Nicotinamide-Adenine-Dinucleotide; specific ionization-state record
+79,Proanthocyanidin,2,108065.0,C31H28O12,,,,PubChem name/CID page (live fetch),1,2026-08-12,
+80,Fish oil (EPA/DHA mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Marine oil supplement; primary actives are EPA and DHA, both separately resolved as tier-2 compounds"
+81,Omega-3 fatty acids (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Category term covering ALA/EPA/DHA, each separately resolved"
+82,Cod liver oil (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Marine oil; contains EPA/DHA plus vitamins A and D
+83,Spirulina (whole-food extract),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Cyanobacterium-derived whole-food supplement, not a single compound"
+84,Grape seed extract (proanthocyanidin mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Primary actives are oligomeric proanthocyanidins; see Proanthocyanidin (tier-2) as a representative compound
+85,Licorice root extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Primary active is glycyrrhizin (tier-2), plus many other flavonoids"
+86,Chamomile extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+87,Kava extract (kavalactone mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Multiple kavalactone compounds, not resolved individually in this pass"
+88,Echinacea extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+89,Hops extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+90,Black cohosh extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+91,Goldenseal extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+92,Fenugreek extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component botanical extract
+93,Feverfew extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Primary active is parthenolide, not resolved individually in this pass"
+94,Bilberry extract (anthocyanin mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component anthocyanin mixture
+95,"Psyllium husk (fiber, mixture)",3,,,,,,Not a single molecule -- no PubChem CID,1,,"Soluble fiber product, not a single compound"
+96,Borage oil (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,"Primary active is gamma-linolenic acid, not resolved individually in this pass"
+97,Saw palmetto extract (mixture),3,,,,,,Not a single molecule -- no PubChem CID,1,,Multi-component fatty-acid/sterol botanical extract

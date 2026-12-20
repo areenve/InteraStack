@@ -1,0 +1,15 @@
+compound,target,hand,chembl,verdict
+Calcitriol (active Vitamin D),CYP24A1,induces,modulates_uncertain,chembl_declined
+Calcitriol (active Vitamin D),VDR,agonist,modulates_uncertain,chembl_declined
+Cannabidiol (CBD),CYP2C9,no_significant_effect,modulates_uncertain,chembl_declined
+Melatonin,CYP1A2,substrate_of,modulates_uncertain,chembl_declined
+Quercetin,CYP3A4,inhibits,modulates_uncertain,chembl_declined
+Cannabidiol (CBD),CYP1A2,inhibits,inhibits,exact_match
+Cannabidiol (CBD),CYP2C19,inhibits,inhibits,exact_match
+Cannabidiol (CBD),CYP2D6,inhibits,inhibits,exact_match
+Gamma-Aminobutyric acid (GABA),GABA_A,agonist,agonist,exact_match
+Quercetin,ABCB1,inhibits,inhibits,exact_match
+Resveratrol,CYP1A2,inhibits,inhibits,exact_match
+Resveratrol,CYP3A4,inhibits,inhibits,exact_match
+Cannabidiol (CBD),CYP3A4,substrate_of,inhibits,same_sign_diff_relation
+Yohimbine,CYP2D6,inhibits/substrate_of,inhibits,same_sign_diff_relation

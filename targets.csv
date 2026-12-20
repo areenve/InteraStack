@@ -1,0 +1,13 @@
+target_id,symbol,name,type
+1,CYP3A4,Cytochrome P450 3A4,enzyme
+2,CYP2D6,Cytochrome P450 2D6,enzyme
+3,CYP2C9,Cytochrome P450 2C9,enzyme
+4,CYP2C19,Cytochrome P450 2C19,enzyme
+5,CYP1A2,Cytochrome P450 1A2,enzyme
+6,CYP24A1,Cytochrome P450 24A1 (vitamin D 24-hydroxylase),enzyme
+7,ABCB1,ATP-binding cassette subfamily B member 1 (P-glycoprotein / P-gp),transporter
+8,GABA_A,GABA-A receptor,receptor
+9,PXR,"Pregnane X receptor (NR1I2), nuclear receptor",receptor
+10,VDR,"Vitamin D receptor, nuclear receptor",receptor
+11,ABCG2,"ATP-binding cassette subfamily G member 2 (BCRP), efflux transporter",transporter
+12,SERT,Sodium-dependent serotonin transporter (SLC6A4),transporter

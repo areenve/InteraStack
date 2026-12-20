@@ -1,0 +1,20 @@
+{
+ "hand_cells": 172,
+ "overlap": 14,
+ "overlap_compounds": 7,
+ "hand_neg_cells": 45,
+ "hand_neg_covered": 1,
+ "contradictions": 0,
+ "contradiction_upper_bound": 0.21531701192718142,
+ "committed": 9,
+ "agree": 9,
+ "agree_lo": 0.7008472464490407,
+ "agree_hi": 1.0,
+ "tally": {
+  "exact_match": 7,
+  "chembl_declined": 5,
+  "same_sign_diff_relation": 2
+ },
+ "chembl_uncertain": 12,
+ "chembl_uncertain_with_potency": 7
+}

@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# SQLite transient files (NOTE: a stale *-journal left behind means a write was
+# interrupted -- see "Operational note" in DB_NOTES.md before deleting it)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# local backups made before edits
+*.bak
+*.docx.bak
+
+# Word lock files
+~$*
+
+# audit output
+citation_audit.csv
+
+# staging
+_to_delete/
